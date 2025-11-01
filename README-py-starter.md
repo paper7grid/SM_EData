@@ -1,3 +1,7 @@
+Hii!! This is my GWC Project I made in Summer Pathways which shows a visual graph related to women across 52 countries, try out my code at trinket to learn more about the visiuals, and their connection towards Gender gap. Some struggles I faced were learning how to format it write, and anaylzing the graph accurately with no bias. Thanks!
+
+
+
 # Empowering Data Project Starter Code
 
 This is a place for you to start building your Empowering Data Project!
